@@ -1,0 +1,10 @@
+path: /home/acer/4_AI_Robotics/cccd_ocr/data/yolo_dataset
+train: images/train
+val: images/val
+
+names:
+  0: id_number
+  1: full_name
+  2: date_of_birth
+  3: gender
+  4: nationality

@@ -1,0 +1,14 @@
+<annotation>
+	<folder>warped</folder>
+	<filename>1.jpg</filename>
+	<path>/home/acer/4_AI_Robotics/cccd_ocr/data/warped/1.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>1794</width>
+		<height>1038</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+</annotation>
